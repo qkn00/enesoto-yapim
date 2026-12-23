@@ -1,52 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#000000">
-<title>Yapım Aşamasındayız</title>
-<link rel="icon" href="data:,">
+<title>Enes Oto Mekanik | Sitemiz yapım aşamasında</title>
+<meta name="description" content="Enes Oto Mekanik">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;box-sizing:border-box}
-html{background:#000}
-body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(34px,6vh,64px);padding:24px;overflow:hidden}
-h1{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(4px,.6vw,10px) clamp(16px,2vw,34px);--h:max(min(14vw,78px),min(7vw,120px))}
-h1 svg{height:var(--h);max-width:100%;fill:#fff}
-.lamba{width:min(86vw,560px);overflow:visible}
-.a,.b,.c{opacity:0;animation:cak .9s linear infinite}
-.b{animation-delay:-.45s}
-.c{animation:cak2 .45s linear infinite}
-@keyframes cak{0%,5%{opacity:1}6%,10%{opacity:.05}11%,16%{opacity:1}17%,21%{opacity:.05}22%,29%{opacity:1}38%,99.9%{opacity:0}}
-@keyframes cak2{0%,64%{opacity:0}65%,75%{opacity:1}77%,84%{opacity:.05}85%,95%{opacity:1}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.a,.b,.c{animation:sol 1.5s ease-in-out infinite}.b{animation-delay:-1s}.c{animation-delay:-.5s}@keyframes sol{0%,66%,100%{opacity:0}33%{opacity:.9}}}
+:root{color-scheme:light dark;--bg:#e9edf0;--fg:#14222d;--soft:#4b5d6b;--accent:#f2b705;--on:#14222d}
+@media (prefers-color-scheme:dark){:root{--bg:#14222d;--fg:#eef2f4;--soft:#a9bac6}}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--fg);font-family:Barlow,system-ui,sans-serif;line-height:1.6}
+.serit{height:22px;background:repeating-linear-gradient(-45deg,var(--accent) 0 22px,#14222d 22px 44px)}
+main{flex:1;width:100%;max-width:760px;margin:auto;padding:48px 24px;display:flex;flex-direction:column;justify-content:center}
+.marka{font-weight:600;font-size:1.2rem}
+h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(3rem,13vw,6.5rem);line-height:.95;margin:20px 0 24px}
+p{color:var(--soft);max-width:48ch;font-size:1.1rem}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+a{padding:14px 26px;border:2px solid var(--fg);color:var(--fg);text-decoration:none;font-weight:600}
+a.ana{background:var(--accent);border-color:var(--accent);color:var(--on)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+address{margin-top:32px;font-style:normal;color:var(--soft)}
 </style>
 </head>
 <body>
-<h1 role="img" aria-label="Yapım aşamasındayız">
-<svg viewBox="2 -4 614 276" style="aspect-ratio:614/276"><use href="#Y"/><use href="#A" x="120"/><use href="#P" x="256"/><use href="#I" x="385"/><use href="#M" x="453"/></svg>
-<svg viewBox="3 -4 1595 276" style="aspect-ratio:1595/276"><use href="#A"/><use href="#S" x="134"/><use href="#C" x="134"/><use href="#A" x="258"/><use href="#M" x="394"/><use href="#A" x="570"/><use href="#S" x="705"/><use href="#I" x="829"/><use href="#N" x="896"/><use href="#D" x="1032"/><use href="#A" x="1164"/><use href="#Y" x="1285"/><use href="#I" x="1419"/><use href="#Z" x="1487"/></svg>
-</h1>
-<svg class="lamba" viewBox="0 30 640 106" aria-hidden="true">
-<defs>
-<linearGradient id="o" x2="0" y2="1"><stop stop-color="#d96a00"/><stop offset=".5" stop-color="#a34700"/><stop offset="1" stop-color="#5c2500"/></linearGradient>
-<linearGradient id="w" x2="0" y2="1"><stop stop-color="#e8eaec"/><stop offset=".5" stop-color="#aeb3b8"/><stop offset="1" stop-color="#6b7076"/></linearGradient>
-<linearGradient id="lo" x2="0" y2="1"><stop stop-color="#ffb02e"/><stop offset=".5" stop-color="#ff9100"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
-<linearGradient id="lw" x2="0" y2="1"><stop stop-color="#f3f7fc"/><stop offset="1" stop-color="#b4c2d2"/></linearGradient>
-<radialGradient id="ho"><stop stop-color="#ff8c00" stop-opacity=".6"/><stop offset=".35" stop-color="#ff7a00" stop-opacity=".2"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
-<radialGradient id="hw"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".35" stop-color="#e6f0ff" stop-opacity=".15"/><stop offset="1" stop-color="#e6f0ff" stop-opacity="0"/></radialGradient>
-<linearGradient id="k" x2="0" y2="1"><stop stop-color="#5a5d61"/><stop offset=".25" stop-color="#2a2c2f"/><stop offset="1" stop-color="#0f1011"/></linearGradient>
-<pattern id="r" width="6" height="10" patternUnits="userSpaceOnUse"><path d="M0 0v10" stroke="#000" stroke-opacity=".22" stroke-width="2"/></pattern>
-<path id="l" d="M40 92V58q0-18 20-18H230V92z"/>
-<path id="m" d="M234 92V40H406V92z"/>
-<path id="n" d="M410 92V40H580q20 0 20 18V92z"/>
-<path id="e" d="M-73 59q0-5 5-5h32q5 0 5 5v16q0 5-5 5h-32q-5 0-5-5zM-21 59q0-5 5-5h32q5 0 5 5v16q0 5-5 5h-32q-5 0-5-5zM31 59q0-5 5-5h32q5 0 5 5v16q0 5-5 5h-32q-5 0-5-5z"/>
-<path id="f" d="M-69 67a17 9 0 0 1 34 0a17 9 0 0 1-34 0zM-17 67a17 9 0 0 1 34 0a17 9 0 0 1-34 0zM35 67a17 9 0 0 1 34 0a17 9 0 0 1-34 0z"/>
-<path id="Y" d="M43 200V124L2 0H50L62 66L64 87H66L69 66L82 0H129L88 124V200Z"/>
-<path id="A" d="M3 200 36 0H96L129 200H87L70 64L67 36H65L62 64L45 200ZM46 164 50 130H82L86 164Z"/>
-<path id="P" d="M9 200V0H61Q82 0 95 8Q109 16 115 31Q122 46 122 69Q122 92 115 107Q108 122 95 130Q82 138 61 138H48V100H60Q70 100 74 92Q78 84 78 68Q78 51 73 45Q69 38 60 38H47L53 32V200Z"/>
-<path id="I" d="M9 200V0H55V200Z"/>
-<path id="M" d="M9 200V0H72L82 86L85 128H87L89 86L99 0H163V200H122V101L123 47H121L113 115L101 200H72L59 115L52 50H50L50 101V200Z"/>
-<path id="C" d="M56 270Q42 270 31 264Q20 257 17 243L45 235Q45 240 47 242Q50 245 54 245Q58 245 61 243Q63 240 63 236Q63 230 58 228Q53 225 44 224L41 217L54 194H74L69 210Q79 214 86 221Q92 229 92 240Q92 254 82 262Q73 271 56 270Z"/>
-<path id="S" d="M60 203Q40 203 28 194Q16 186 10 171Q4 156 4 137H42Q42 149 44 157Q46 164 50 167Q54 170 59 170Q64 170 67 167Q70 165 71 160Q72 156 72 150Q72 143 70 138Q69 134 65 130Q62 126 57 122Q52 118 45 114Q38 109 31 104Q24 99 18 92Q13 84 9 75Q6 65 6 52Q6 33 13 21Q20 9 32 3Q44 -2 59 -2Q77 -2 89 4Q101 10 107 24Q114 37 114 59H75Q76 48 74 42Q73 36 69 33Q66 30 61 30Q57 30 54 32Q51 35 50 39Q49 43 49 49Q49 57 51 63Q54 68 59 73Q65 77 74 82Q82 87 90 93Q97 100 103 107Q109 114 112 124Q116 133 116 146Q116 165 109 178Q102 190 90 196Q77 203 60 203Z"/>
-<path id="N" d="M9 200V0H56L83 113H85L83 
+<div class="serit"></div>
+<main>
+  <div class="marka">Enes Oto Mekanik · SsangYong özel servisi</div>
+  <h1>Sitemiz liftte,<br>bakımı sürüyor.</h1>
+  <p>Web sitemizi hazırlıyoruz, çok yakında yayında olacak. Servis ve randevu için bize doğrudan ulaşabilirsiniz.</p>
+  <nav id="butonlar"></nav>
+  <address id="adres"></address>
+</main>
+<div class="serit"></div>
+<script>
+// BİLGİLERİ BURAYA YAZIN (boş kalanlar sayfada görünmez)
+const TELEFON = "";   // örnek: "905XXXXXXXXX" (başında 90, boşluksuz)
+const ADRES   = "";   // örnek: "Sanayi Sitesi, ... Blok No: ..."
+
+const nav = document.getElementById("butonlar");
+function buton(metin, link, sinif){
+  const a = document.createElement("a");
+  a.textContent = metin; a.href = link; if (sinif) a.className = sinif;
+  nav.appendChild(a);
+}
+if (TELEFON){
+  buton("Hemen ara", "tel:+" + TELEFON, "ana");
+  buton("WhatsApp’tan yaz", "https://wa.me/" + TELEFON);
+}
+document.getElementById("adres").textContent = ADRES;
+</script>
+</body>
+</html>
